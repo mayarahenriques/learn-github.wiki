@@ -1,0 +1,1 @@
+Sobre a arquitetura do sistema
